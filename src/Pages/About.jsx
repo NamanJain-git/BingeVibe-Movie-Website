@@ -7,7 +7,7 @@ const About = () => {
         <div>
 
             <h1>🎬 Project Title</h1>
-            {/* <img src={logo} alt="BingeVibe Logo" className="w-25 h-12 object-contain hidden sm:block" /> */}
+            
             <h2>BingeVibe – Movie Discovery and Watchlist Web App</h2><br />
 
             <h3>🌟 Project Overview</h3>

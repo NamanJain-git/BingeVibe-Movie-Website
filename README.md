@@ -1,16 +1,82 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+            <h1>🎬 Project Title</h1>
+            
+            <h2>BingeVibe – Movie Discovery and Watchlist Web App</h2><br />
 
-Currently, two official plugins are available:
+            <h2>YOU CAN CHECK THIS WEBSITE----- bingevibe-streaming.netlify.app</h2>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+            <h3>🌟 Project Overview</h3>
 
-## React Compiler
+            <p>BingeVibe is a modern, responsive movie website designed to let users discover, explore, and save movies to a personal watchlist. <br />
+                Built with React.js, Tailwind CSS, and Bootstrap, the platform features a dark cinematic UI inspired by Netflix and Prime Video, with a smooth and engaging user experience.</p>
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+            <h4>⚙️ Tech Stack</h4>
 
-## Expanding the ESLint configuration
+            <pre>{`
+            Category	            Tools / Libraries	         Purpose
+            Frontend Framework	    React.js (with Vite)	     Component-based fast UI
+            Styling	                Tailwind CSS + Bootstrap	 Rapid, responsive design
+            Routing	                React Router DOM	         For page navigation
+            Icons	                React Icons / Lucide React	 For nav icons and buttons
+            State Management	    React useState, useEffect	 Manage movies, watchlist, etc.
+            Data (API)	            TMDb API / Dummy JSON	     Fetch movie data
+            Animations	            Framer Motion (optional)	 Smooth transitions
+            Build Tool	            Vite	                     Fast development server
+            Version Control	        Git + GitHub	             Code backup and collaboration
+            `}</pre>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+            <h4>🎨 Design System</h4> <br />
+
+            <h5>🎭 Theme:Dark Cinematic Theme — sleek, neon-accented UI on deep navy background.</h5>
+
+            <h5>🏠 1. Home Page</h5>
+
+            Hero carousel (top trending movie posters)
+            Category sections: Trending, Top Rated, New Releases
+            “Watch Now” button and “Add to Watchlist” hover effects
+            Gradient overlays on posters
+
+            <h5>🎥 2. Movies Page</h5>
+
+            Grid view of all movies
+            Genre-based filters (Action, Drama, Sci-Fi, etc.)
+            Search bar with instant filtering
+            Pagination or “Load More” button
+
+            <h5>💾 3. Watchlist Page</h5>
+
+            Displays all movies user added
+            Option to remove a movie
+            LocalStorage integration (data persists after reload)
+
+            <h5>👤 4. About Page</h5>
+
+            Brief project description
+            Developer details (you 👨‍💻 – Naman Jain)
+            Tech stack used
+            Credits for movie data (TMDb API)
+
+            <h5>🔍 5. Search Feature</h5>
+
+            Top search bar (global)
+            Filters results across all movies dynamically
+
+            <h5>📱 6. Responsive Navbar</h5>
+
+            Left: Logo + Brand name (or initials logo)
+            Right: Navigation links, search, and sign-in button
+            Mobile: collapsible ☰ menu with animations
+
+            <h5>🧠 7. Watchlist Management</h5>
+
+            “Add to Watchlist” and “Remove” buttons
+            Data saved using React state + localStorage
+            Small animation for feedback
+
+            <h3>🧑‍💻 Developer Info</h3>
+
+            Name: Naman Jain
+            Role: Frontend Developer
+            Duration: 1 Week Project
+            Tools Used: React, Vite, Tailwind, Bootstrap, TMDb API
+            Theme: Dark Mode — Neon Gradient Accents
