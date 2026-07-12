@@ -1,5 +1,5 @@
 
-            🎬 Project Title
+            <h1>🎬 Project Title</h1>
             
             BingeVibe – Movie Discovery and Watchlist Web App
 
