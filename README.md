@@ -49,6 +49,6 @@
              <h3>🧑‍💻 Developer Info</h3>
              Name: Naman Jain
             Role: Frontend Developer
-            Duration: 1 6 months Project
+            Duration: 6 months Project
             Tools Used: React, Vite, Tailwind, Bootstrap, TMDb API
             Theme: Dark Mode — Neon Gradient Accents
